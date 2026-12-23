@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510">
+<rect width="100%" height="100%" fill="#F3F6FA" rx="12"/>
+<text x="24" y="35" font-size="22" font-weight="bold" fill="#142D4E" font-family="Arial">Risk capture vs. customer value | fixed quotas</text>
+<g font-family="Arial" font-size="12" fill="#496079">
+<line x1="78.0" x2="78.0" y1="70" y2="405" stroke="#D8E0EA"/>
+<line x1="78" x2="713" y1="405.0" y2="405.0" stroke="#D8E0EA"/>
+<text x="78.0" y="425" text-anchor="middle">0</text>
+<text x="66" y="409.0" text-anchor="end">0</text>
+<line x1="205.0" x2="205.0" y1="70" y2="405" stroke="#D8E0EA"/>
+<line x1="78" x2="713" y1="338.0" y2="338.0" stroke="#D8E0EA"/>
+<text x="205.0" y="425" text-anchor="middle">20</text>
+<text x="66" y="342.0" text-anchor="end">10</text>
+<line x1="332.0" x2="332.0" y1="70" y2="405" stroke="#D8E0EA"/>
+<line x1="78" x2="713" y1="271.0" y2="271.0" stroke="#D8E0EA"/>
+<text x="332.0" y="425" text-anchor="middle">40</text>
+<text x="66" y="275.0" text-anchor="end">20</text>
+<line x1="459.0" x2="459.0" y1="70" y2="405" stroke="#D8E0EA"/>
+<line x1="78" x2="713" y1="204.0" y2="204.0" stroke="#D8E0EA"/>
+<text x="459.0" y="425" text-anchor="middle">60</text>
+<text x="66" y="208.0" text-anchor="end">30</text>
+<line x1="586.0" x2="586.0" y1="70" y2="405" stroke="#D8E0EA"/>
+<line x1="78" x2="713" y1="137.0" y2="137.0" stroke="#D8E0EA"/>
+<text x="586.0" y="425" text-anchor="middle">80</text>
+<text x="66" y="141.0" text-anchor="end">40</text>
+<line x1="713.0" x2="713.0" y1="70" y2="405" stroke="#D8E0EA"/>
+<line x1="78" x2="713" y1="70.0" y2="70.0" stroke="#D8E0EA"/>
+<text x="713.0" y="425" text-anchor="middle">100</text>
+<text x="66" y="74.0" text-anchor="end">50</text>
+<polyline points="382.54,235.85 563.97,227.58 648.20,173.55" fill="none" stroke="#427FB9" stroke-width="3"/>
+<circle cx="382.54" cy="235.85" r="4.5" fill="#427FB9" stroke="white"/>
+<text x="376.5408163265306" y="226.85417048579285" text-anchor="end" fill="#427FB9">10%</text>
+<circle cx="563.97" cy="227.58" r="4.5" fill="#427FB9" stroke="white"/>
+<text x="557.9693877551019" y="218.5807786851096" text-anchor="end" fill="#427FB9">20%</text>
+<circle cx="648.20" cy="173.55" r="4.5" fill="#427FB9" stroke="white"/>
+<text x="642.2040816326531" y="164.54740854928758" text-anchor="end" fill="#427FB9">30%</text>
+<rect x="78" y="478" width="14" height="14" rx="3" fill="#427FB9"/>
+<text x="98" y="489">Risk Only</text>
+<polyline points="343.66,212.41 414.94,179.20 492.69,154.59" fill="none" stroke="#D36564" stroke-width="3"/>
+<circle cx="343.66" cy="212.41" r="4.5" fill="#D36564" stroke="white"/>
+<text x="337.6632653061224" y="203.41226564452964" text-anchor="end" fill="#D36564">10%</text>
+<circle cx="414.94" cy="179.20" r="4.5" fill="#D36564" stroke="white"/>
+<text x="408.9387755102041" y="170.20424964586292" text-anchor="end" fill="#D36564">20%</text>
+<circle cx="492.69" cy="154.59" r="4.5" fill="#D36564" stroke="white"/>
+<text x="486.6938775510204" y="145.58868635947013" text-anchor="end" fill="#D36564">30%</text>
+<rect x="308" y="478" width="14" height="14" rx="3" fill="#D36564"/>
+<text x="328" y="489">Value Aware</text>
+<text x="395.5" y="448" text-anchor="middle">Observed churn captured (%)</text>
+<text transform="translate(24 237.5) rotate(-90)" text-anchor="middle">Captured relative-value proxy</text>
+</g></svg>

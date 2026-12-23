@@ -33,7 +33,20 @@ A descriptive customer analytics module built with Python, SQLite, and Power BI.
 
 ## Current status
 
-Data audits, feature governance, and the frozen group-aware v1 split are complete. Reproducible environment documentation and automated validation tests have been added. A Train-only DummyClassifier baseline has been evaluated with group-aware cross-validation. An initial Logistic Regression baseline has also been evaluated with Train-only group-aware cross-validation. Probability calibration and final model selection remain pending. See [Dummy Baseline](docs/dummy_baseline.md) and [Logistic Baseline](docs/logistic_baseline.md).
+The project now includes reproducible customer analytics, a two-page Power BI report, group-aware model development, sigmoid calibration, held-out test evaluation, and illustrative value-aware retention policy analysis. All 30 automated tests passed.
+
+## Final evaluation highlights
+
+- Held-out test ROC-AUC: **0.9311**; average precision: **0.7492**.
+- Sigmoid recalibration reduced log loss from **0.2241 to 0.2227**, with comparable Brier scores and unchanged ranking metrics.
+- At a 20% outreach quota, value-aware targeting captured approximately **27% more relative customer value** than risk-only targeting, but fewer churn cases.
+- Fixed-quota policies were negative under the illustrative cost and success assumptions. A separate post-hoc positive-utility scenario selected 22 eligible customers with positive expected utility. This requires independent validation.
+
+![Reliability diagram](docs/results/reliability_diagram.svg)
+
+![Retention trade-offs](docs/results/retention_tradeoffs.svg)
+
+See the [final evaluation and decision analysis](docs/final_evaluation.md), the [frozen protocol](docs/calibration_protocol.md), and [aggregate results](docs/results/).
 
 ## Reproducing the initial audits
 
@@ -100,7 +113,6 @@ See [Robustness and Sensitivity Summary](docs/robustness_summary.md) for the con
 
 ## Next steps
 
-- Review the provisional model configuration and define the probability-calibration protocol.
-- Evaluate predictive performance and probability calibration.
-- Study value-aware retention decisions under limited budgets.
-- Assess decision stability and sensitivity to assumptions.
+- Validate predictive performance on an independent, prospective customer cohort.
+- Verify the economic meaning of Customer Value and actual intervention costs.
+- Estimate retention intervention effects from appropriately designed experiments before deployment.

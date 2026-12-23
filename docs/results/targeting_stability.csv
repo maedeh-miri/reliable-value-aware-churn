@@ -1,0 +1,7 @@
+budget,policy,overlap_rate,jaccard
+0.1,risk_only,1.0,1.0
+0.1,value_aware,0.9354838709677419,0.8787878787878788
+0.2,risk_only,1.0,1.0
+0.2,value_aware,0.96,0.9230769230769231
+0.3,risk_only,1.0,1.0
+0.3,value_aware,0.973404255319149,0.9481865284974094

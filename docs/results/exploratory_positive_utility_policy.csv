@@ -1,0 +1,7 @@
+budget_cap,policy,contacts,expected_net_proxy,scenario_net_proxy
+0.1,no_contact,0,0.0,0.0
+0.1,positive_utility,22,1.2456632240776613,1.9743688025997832
+0.2,no_contact,0,0.0,0.0
+0.2,positive_utility,22,1.2456632240776613,1.9743688025997832
+0.3,no_contact,0,0.0,0.0
+0.3,positive_utility,22,1.2456632240776613,1.9743688025997832
