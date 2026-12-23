@@ -1,118 +1,99 @@
-# Reliable Value-Aware Churn Decisions
+# Customer Churn & Value-Aware Retention Analytics
 
-A reproducible machine learning portfolio project investigating how
-churn predictions can support reliable customer retention decisions.
+**Python · SQL (SQLite) · Power BI · Scikit-learn**
 
-## Research focus
+An end-to-end telecom churn analytics project that connects descriptive business reporting, reliable probability estimation, and illustrative retention decision-making under budget constraints.
 
-- Data integrity and feature governance
-- Leakage-aware model evaluation
-- Probability calibration
-- Value-aware retention targeting under limited budgets
-- Decision stability and sensitivity analysis
+[Customer analytics](#customer-analytics) | [Predictive evaluation](#predictive-evaluation) | [Retention strategy](#retention-strategy) | [Reproducibility](#reproducibility)
 
-## Dataset
+## Project at a glance
 
-UCI Iranian Churn Dataset, ID 563.
-DOI: https://doi.org/10.24432/C5JW3Z
+| Business analytics | Machine learning |
+|---|---|
+| 1,894 training-cohort customer records | Validated group-aware split of 3,150 observations |
+| Eight SQL queries and two Power BI report pages | Logistic Regression and sigmoid recalibration |
+| Risk, customer volume, and segment comparison | Held-out evaluation and retention policy simulation |
 
-## Customer churn analytics
+## Customer analytics
 
-A descriptive customer analytics module built with Python, SQLite, and Power BI. It uses only the validated training cohort (1,894 customers), preserving the calibration and test partitions for model evaluation.
+**Business question:** Which customer segments show elevated churn, and which segments contribute the most churn cases?
 
-**Key result:** overall observed churn was 15.79%. Customers with complaints had an 81.63% churn rate, compared with 10.25% without complaints. Risk and churn volume are considered separately to support retention planning.
+![Customer churn overview](dashboard/churn_overview.png)
 
-![Executive dashboard](dashboard/churn_overview.png)
+| KPI | Training cohort |
+|---|---:|
+| Customers | 1,894 |
+| Churn cases | 299 |
+| Retained customers | 1,595 |
+| Observed churn rate | 15.79% |
+
+### Key findings
+
+- Complaint-related churn rates were 81.63% (120/147) versus 10.25% (179/1,747) without complaints. Despite lower risk, the larger non-complaint segment contributed more churn cases.
+- Pay-as-you-go customers accounted for 295 of 299 observed churn cases.
+- Customers without recorded calls had a 52.50% observed churn rate. Low usage and shorter subscription tenure warrant investigation, rather than causal conclusions.
 
 ![Retention opportunities](dashboard/retention_opportunities.png)
 
-- [SQL analysis](sql/)
-- [Reproducible export](scripts/build_analytics.py)
-- [Power BI project](dashboard/Customer_Churn_Analysis.pbip)
-- [Findings and limitations](docs/customer_churn_analytics.md)
+**Analytics files:** [business findings](docs/customer_churn_analytics.md) · [SQL queries](sql/) · [Power BI project](dashboard/Customer_Churn_Analysis.pbip) · [reproducible export](scripts/build_analytics.py)
 
-## Current status
+## Predictive evaluation
 
-The project now includes reproducible customer analytics, a two-page Power BI report, group-aware model development, sigmoid calibration, held-out test evaluation, and illustrative value-aware retention policy analysis. All 30 automated tests passed.
+The approved Logistic Regression pipeline uses leakage-aware preprocessing and a frozen group-aware split: 1,894 Train, 628 Calibration, and 628 Test observations. The base model is fitted only on Train, while the sigmoid calibrator is fitted on Calibration. Final Test is not used for model selection.
 
-## Final evaluation highlights
-
-- Held-out test ROC-AUC: **0.9311**; average precision: **0.7492**.
-- Sigmoid recalibration reduced log loss from **0.2241 to 0.2227**, with comparable Brier scores and unchanged ranking metrics.
-- At a 20% outreach quota, value-aware targeting captured approximately **27% more relative customer value** than risk-only targeting, but fewer churn cases.
-- Fixed-quota policies were negative under the illustrative cost and success assumptions. A separate post-hoc positive-utility scenario selected 22 eligible customers with positive expected utility. This requires independent validation.
+| Held-out metric | Raw | Sigmoid |
+|---|---:|---:|
+| ROC-AUC | 0.9311 | 0.9311 |
+| Average precision | 0.7492 | 0.7492 |
+| Brier score | 0.0709 | 0.0709 |
+| Log loss | 0.2241 | 0.2227 |
+| Precision at 0.5 | 0.7963 | 0.8077 |
+| Recall at 0.5 | 0.4388 | 0.4286 |
 
 ![Reliability diagram](docs/results/reliability_diagram.svg)
 
-![Retention trade-offs](docs/results/retention_tradeoffs.svg)
+Sigmoid recalibration produced a small log-loss improvement, while ranking metrics remained unchanged. This does not establish a substantial calibration improvement.
 
-See the [final evaluation and decision analysis](docs/final_evaluation.md), the [frozen protocol](docs/calibration_protocol.md), and [aggregate results](docs/results/).
+See the [feature governance](docs/feature_governance.md), [frozen split](docs/split_protocol.md), [robustness analysis](docs/robustness_summary.md), and [evaluation protocol](docs/calibration_protocol.md).
 
-## Reproducing the initial audits
+## Retention strategy
 
-Run these commands from the repository root after installing pandas:
+Risk-only and value-aware targeting are compared at fixed outreach quotas. At a 20% quota (125 contacts):
 
-python experiments/data_integrity_audit.py
-python experiments/feature_semantics_audit.py
+| Policy | Observed churn cases captured | Captured relative-value proxy |
+|---|---:|---:|
+| Risk-only | 75 | 26.48 |
+| Value-aware | 52 | 33.70 |
 
-## Important limitations
+![Risk and value trade-offs](docs/results/retention_tradeoffs.svg)
 
-The dataset does not provide observed retention-intervention outcomes.
-Any future intervention utility calculations will therefore rely on
-explicit simulation assumptions, not causal effect estimates.
+Value-aware targeting captured approximately 27% more relative value but fewer observed churn cases. Both fixed-quota strategies had negative simulated net utility under the assumed costs and intervention success rate.
 
-## Environment and validation
+A separate, post-hoc budget-cap scenario selected 22 eligible customers with positive expected utility. It was explored after observing Test results and needs independent validation. No real-world profitability or causal uplift is claimed.
 
-Reference environment: Windows, Python 3.13.2.
+**Technical files:** [final evaluation](docs/final_evaluation.md) · [aggregate results](docs/results/) · [experiments](experiments/)
 
-Direct dependencies are listed in `requirements.txt`.
-The recorded environment snapshot is in `requirements-lock.txt`.
+## Reproducibility
 
-For setup and reproducibility limitations, see [Environment](docs/environment.md).
+Reference environment: Python 3.13.2 on Windows. The [environment documentation](docs/environment.md) records dependency and reproducibility details. Obtain the original UCI snapshot as described in [data provenance](data/README.md) at `data/raw/iranian_churn.csv`.
 
-### Install dependencies
-
-From the repository root:
-
+    py -3.13 -m venv .venv
     .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-
-### Validate the frozen split
-
-The original dataset must be available at `data/raw/iranian_churn.csv`.
-
     .\.venv\Scripts\python.exe -m experiments.validate_split_manifest
+    .\.venv\Scripts\python.exe scripts/build_analytics.py
 
-For the split design and limitations, see [Split Protocol](docs/split_protocol.md).
+Open the Power BI project and update the local CSV input path if required. The generated database, CSV and Power BI cache are ignored by Git.
 
-### Run automated tests
+The full reproducible predictive and decision analysis commands are in the [final evaluation](docs/final_evaluation.md).
+
+**Validation:** all 30 automated tests passed, including a test verifying that changes to Test rows do not affect base-model or calibrator fitting.
 
     .\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py" -v
 
-The tests use temporary synthetic data and do not modify the frozen v1 split.
+## Limitations
 
-### Check installed dependencies
+The dataset is historical and has no verified customer identifiers or observed retention intervention outcomes. Churn associations are descriptive, not causal. Customer Value is a relative proxy, not verified currency, and utility results depend on illustrative assumptions. Deployment requires independent, prospective evaluation and credible intervention-effect estimates.
 
-    .\.venv\Scripts\python.exe -m pip check
+## Data source
 
-## Robustness and sensitivity analyses
-
-Four Train-only sensitivity analyses have been completed:
-
-- Complains ablation: removing Complains substantially reduced predictive performance.
-- Charge Amount encoding: numeric and one-hot representations produced similar results; numeric encoding is retained provisionally.
-- Age Group encoding: one-hot encoding performed modestly better than ordinal encoding.
-- Regularization sensitivity: C = 1.0 and C = 10.0 produced similar results; C = 1.0 is retained provisionally.
-
-All comparisons use group-aware cross-validation within Train.
-
-These findings support provisional modeling decisions. They do not establish causal relationships or statistical significance.
-
-The reserved Calibration and Test partitions have not been used.
-
-See [Robustness and Sensitivity Summary](docs/robustness_summary.md) for the consolidated findings and links to individual experiments.
-
-## Next steps
-
-- Validate predictive performance on an independent, prospective customer cohort.
-- Verify the economic meaning of Customer Value and actual intervention costs.
-- Estimate retention intervention effects from appropriately designed experiments before deployment.
+[UCI Iranian Churn Dataset](https://doi.org/10.24432/C5JW3Z), dataset ID 563, CC BY 4.0. Predictors summarize the first nine months; churn is measured at the end of month twelve. The original dataset is excluded from Git.

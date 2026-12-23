@@ -19,7 +19,7 @@ Identify customer segments with elevated observed churn and distinguish churn ri
 - Pay-as-you-go customers with complaints have high observed risk (116/135), while those without complaints have greater churn volume (179 cases).
 
 ## Limitations
-These findings describe the training cohort and do not establish causal relationships, intervention effects, or future churn probabilities. Small customer segments require cautious interpretation. Model calibration and final test evaluation remain separate tasks.
+These findings describe the training cohort and do not establish causal relationships, intervention effects, or future churn probabilities. Small customer segments require cautious interpretation. Calibration and final testing are documented separately in the [final evaluation](final_evaluation.md).
 
 ## Reproduction
 From the repository root, run:
