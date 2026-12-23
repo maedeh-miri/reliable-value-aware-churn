@@ -1,4 +1,4 @@
-﻿# Reliable Value-Aware Churn Decisions
+# Reliable Value-Aware Churn Decisions
 
 A reproducible machine learning portfolio project investigating how
 churn predictions can support reliable customer retention decisions.
@@ -15,6 +15,21 @@ churn predictions can support reliable customer retention decisions.
 
 UCI Iranian Churn Dataset, ID 563.
 DOI: https://doi.org/10.24432/C5JW3Z
+
+## Customer churn analytics
+
+A descriptive customer analytics module built with Python, SQLite, and Power BI. It uses only the validated training cohort (1,894 customers), preserving the calibration and test partitions for model evaluation.
+
+**Key result:** overall observed churn was 15.79%. Customers with complaints had an 81.63% churn rate, compared with 10.25% without complaints. Risk and churn volume are considered separately to support retention planning.
+
+![Executive dashboard](dashboard/churn_overview.png)
+
+![Retention opportunities](dashboard/retention_opportunities.png)
+
+- [SQL analysis](sql/)
+- [Reproducible export](scripts/build_analytics.py)
+- [Power BI project](dashboard/Customer_Churn_Analysis.pbip)
+- [Findings and limitations](docs/customer_churn_analytics.md)
 
 ## Current status
 

@@ -4,3 +4,12 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 data/raw/
+
+/churn_analytics.db
+/churn_dashboard.csv
+
+# Power BI local files and backups
+**/.pbi/
+/dashboard/New folder/
+/dashboard/New folder (2)/
+/dashboard/Customer_Churn_Analysis.pbix

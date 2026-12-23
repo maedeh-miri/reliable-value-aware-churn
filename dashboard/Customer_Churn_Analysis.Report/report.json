@@ -1,0 +1,232 @@
+{
+  "config": "{\"version\":\"5.61\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.61\",\"type\":2},\"customTheme\":{\"name\":\"Telecom_Insight___Navy_&_Teal2512354672834821.json\",\"version\":\"5.61\",\"type\":1}},\"activeSectionIndex\":1,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "Portfolio_Canvas_Background5439070433642023.png",
+            "path": "Portfolio_Canvas_Background5439070433642023.png",
+            "type": 100
+          },
+          {
+            "name": "Portfolio_Canvas_Background9007016047998679.png",
+            "path": "Portfolio_Canvas_Background9007016047998679.png",
+            "type": 100
+          },
+          {
+            "name": "Telecom_Insight___Navy_&_Teal2512354672834821.json",
+            "path": "Telecom_Insight___Navy_&_Teal2512354672834821.json",
+            "type": 201
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Portfolio_Canvas_Background.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Portfolio_Canvas_Background5439070433642023.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}}}}]}}",
+      "displayName": "Retention Opportunities",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "b38f239d916145174161",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"124e8e824d3544ab9937\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":460,\"z\":5000,\"width\":760,\"height\":236,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"WHERE TO INVESTIGATE FIRST\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"15pt\",\"color\":\"#142d4e\"}}]},{\"textRuns\":[{\"value\":\"HIGH OBSERVED RISK  |  Pay-as-you-go + complaint: 85.93% (116/135).\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"12pt\",\"color\":\"#d36564\"}}]},{\"textRuns\":[{\"value\":\"Investigate service pain points and review retention outreach feasibility.\",\"textStyle\":{\"fontSize\":\"11pt\",\"color\":\"#142d4e\"}}]},{\"textRuns\":[{\"value\":\"HIGH CHURN VOLUME  |  Pay-as-you-go + no complaint: 179 churn cases.\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"12pt\",\"color\":\"#0c8f8a\"}}]},{\"textRuns\":[{\"value\":\"Monitor usage and investigate non-complaint reasons for churn.\",\"textStyle\":{\"fontSize\":\"11pt\",\"color\":\"#142d4e\"}}]},{\"textRuns\":[{\"value\":\"SMALL SAMPLES  |  Contract + complaint: 4 churn cases out of 12.\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"11pt\",\"color\":\"#7969b1\"}}]},{\"textRuns\":[{\"value\":\"Priorities are descriptive hypotheses, not causal estimates or validated uplift.\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#496079\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E8F2FA'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E8F2FA'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 236.00,
+          "width": 760.00,
+          "x": 24.00,
+          "y": 460.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"6789205b96ac4b92bd16\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1036,\"y\":12,\"z\":1000,\"width\":220,\"height\":80,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"TELECOM INSIGHTS\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontWeight\":\"bold\",\"color\":\"#FFFFFF\"}}]},{\"textRuns\":[{\"value\":\"02  |  RETENTION\",\"textStyle\":{\"fontSize\":\"11pt\",\"fontWeight\":\"normal\",\"color\":\"#E3FAF5\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0C8F8A'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0C8F8A'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 80.00,
+          "width": 220.00,
+          "x": 1036.00,
+          "y": 12.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"803745efcd61401997da\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1000,\"height\":80,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"RETENTION OPPORTUNITIES\",\"textStyle\":{\"fontSize\":\"24pt\",\"fontWeight\":\"bold\",\"color\":\"#FFFFFF\"}}]},{\"textRuns\":[{\"value\":\"02 / SEGMENT PRIORITIZATION   |   Bubble size represents customer count   |   Training sample only\",\"textStyle\":{\"fontSize\":\"11pt\",\"fontWeight\":\"normal\",\"color\":\"#D6E8F4\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 80.00,
+          "width": 1000.00,
+          "x": 24.00,
+          "y": 12.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"a8991edea4d5dc8e8dab\",\"layouts\":[{\"id\":0,\"position\":{\"x\":800,\"y\":405,\"width\":456,\"height\":291,\"z\":4000,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"churn_dashboard.age_group\",\"active\":true}],\"Y\":[{\"queryRef\":\"churn_dashboard.Churned Customers\"}],\"Tooltips\":[{\"queryRef\":\"churn_dashboard.Churn Rate\"},{\"queryRef\":\"churn_dashboard.Total Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"age_group\"},\"Name\":\"churn_dashboard.age_group\",\"NativeReferenceName\":\"age_group\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7969B1'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Churned customers by age group'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 291.00,
+          "width": 456.00,
+          "x": 800.00,
+          "y": 405.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"e03ee6401e9b59920156\",\"layouts\":[{\"id\":0,\"position\":{\"x\":800,\"y\":107,\"width\":456,\"height\":282,\"z\":3000,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"churn_dashboard.Tenure Group\",\"active\":true}],\"Y\":[{\"queryRef\":\"churn_dashboard.Churn Rate\"}],\"Tooltips\":[{\"queryRef\":\"churn_dashboard.Total Customers\"},{\"queryRef\":\"churn_dashboard.Churned Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Tenure Group\"},\"Name\":\"churn_dashboard.Tenure Group\",\"NativeReferenceName\":\"Tenure Group\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C58D2A'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Churn rate by subscription length'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 282.00,
+          "width": 456.00,
+          "x": 800.00,
+          "y": 107.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"e429584594d1bedee157\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":107,\"width\":760,\"height\":337,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"X\":[{\"queryRef\":\"churn_dashboard.Churned Customers\",\"active\":true}],\"Y\":[{\"queryRef\":\"churn_dashboard.Churn Rate\"}],\"Size\":[{\"queryRef\":\"churn_dashboard.Total Customers\"}],\"Category\":[{\"queryRef\":\"churn_dashboard.Customer Segment\",\"active\":true}],\"Series\":[{\"queryRef\":\"churn_dashboard.Customer Segment\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Customer Segment\"},\"Name\":\"churn_dashboard.Customer Segment\",\"NativeReferenceName\":\"Customer Segment\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"end\":{\"expr\":{\"Literal\":{\"Value\":\"210D\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Risk vs. volume | each bubble is a customer segment'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 337.00,
+          "width": 760.00,
+          "x": 24.00,
+          "y": 107.00,
+          "z": 2000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Portfolio_Canvas_Background.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Portfolio_Canvas_Background9007016047998679.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}}}}]}}",
+      "displayName": "Churn Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "f1aaeb3c8d2b52b6d4a8",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"0120cd9eb84698582778\",\"layouts\":[{\"id\":0,\"position\":{\"x\":957,\"y\":103,\"z\":5000,\"width\":299,\"height\":123,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"churn_dashboard.Churn Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"value\":[{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"29D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}}},\"selector\":{\"metadata\":\"churn_dashboard.Churn Rate\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFF3DC'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C58D2A'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 123.00,
+          "width": 299.00,
+          "x": 957.00,
+          "y": 103.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"03bf6bd0d0008687e0b5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":240,\"z\":6000,\"width\":400,\"height\":213,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"churn_dashboard.Complaint Status\",\"active\":true}],\"Y\":[{\"queryRef\":\"churn_dashboard.Churn Rate\"}],\"Tooltips\":[{\"queryRef\":\"churn_dashboard.Total Customers\"},{\"queryRef\":\"churn_dashboard.Churned Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Complaint Status\"},\"Name\":\"churn_dashboard.Complaint Status\",\"NativeReferenceName\":\"Complaint Status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D36564'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Churn rate | complaint status'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 213.00,
+          "width": 400.00,
+          "x": 24.00,
+          "y": 240.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"1ab3a4806656454c1490\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1000,\"height\":80,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"CUSTOMER CHURN ANALYSIS\",\"textStyle\":{\"fontSize\":\"24pt\",\"fontWeight\":\"bold\",\"color\":\"#FFFFFF\"}}]},{\"textRuns\":[{\"value\":\"01 / EXECUTIVE OVERVIEW   |   Training cohort: 1,894 customers   |   UCI Iranian Churn\",\"textStyle\":{\"fontSize\":\"11pt\",\"fontWeight\":\"normal\",\"color\":\"#D6E8F4\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 80.00,
+          "width": 1000.00,
+          "x": 24.00,
+          "y": 12.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"413a6d16190c4702c5a2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":646,\"y\":103,\"z\":4000,\"width\":299,\"height\":123,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"churn_dashboard.Retained Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Retained Customers\"},\"Name\":\"churn_dashboard.Retained Customers\",\"NativeReferenceName\":\"Retained Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Retained Customers\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"value\":[{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"29D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}}},\"selector\":{\"metadata\":\"churn_dashboard.Retained Customers\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E6F5F1'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0C8F8A'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 123.00,
+          "width": 299.00,
+          "x": 646.00,
+          "y": 103.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"5b3303b8d32788a41e83\",\"layouts\":[{\"id\":0,\"position\":{\"x\":335,\"y\":103,\"z\":3000,\"width\":299,\"height\":123,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"churn_dashboard.Churned Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"value\":[{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"29D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}}},\"selector\":{\"metadata\":\"churn_dashboard.Churned Customers\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FCEDEB'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D36564'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 123.00,
+          "width": 299.00,
+          "x": 335.00,
+          "y": 103.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"5f97abb150ee433a93a5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":804.3890274314214,\"y\":568.2793017456358,\"z\":11000,\"width\":451.57107231920196,\"height\":127.48129675810473,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"KEY FINDINGS  |  UNFILTERED\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"13pt\",\"color\":\"#142d4e\"}}]},{\"textRuns\":[{\"value\":\"81.63% complaint churn vs. 10.25% without complaints.\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#142d4e\"}}]},{\"textRuns\":[{\"value\":\"295 of 299 churn cases are pay-as-you-go customers.\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#142d4e\"}}]},{\"textRuns\":[{\"value\":\"Lower call usage is associated with higher observed churn.\",\"textStyle\":{\"fontSize\":\"10pt\",\"color\":\"#142d4e\"}}]},{\"textRuns\":[{\"value\":\"Descriptive associations; no causal claims.\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#496079\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E7F5F2'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A9DAD3'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 127.48,
+          "width": 451.57,
+          "x": 804.39,
+          "y": 568.28,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"665c6cc991613ba9b9eb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":240,\"z\":7000,\"width\":400,\"height\":213,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"churn_dashboard.plan_type\",\"active\":true}],\"Y\":[{\"queryRef\":\"churn_dashboard.Churn Rate\"}],\"Tooltips\":[{\"queryRef\":\"churn_dashboard.Total Customers\"},{\"queryRef\":\"churn_dashboard.Churned Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"plan_type\"},\"Name\":\"churn_dashboard.plan_type\",\"NativeReferenceName\":\"plan_type\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#427FB9'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Churn rate | tariff plan'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 213.00,
+          "width": 400.00,
+          "x": 440.00,
+          "y": 240.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"67c93bb35b2a43c982db\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1036,\"y\":12,\"z\":1000,\"width\":220,\"height\":80,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"TELECOM INSIGHTS\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontWeight\":\"bold\",\"color\":\"#FFFFFF\"}}]},{\"textRuns\":[{\"value\":\"01  |  OVERVIEW\",\"textStyle\":{\"fontSize\":\"11pt\",\"fontWeight\":\"normal\",\"color\":\"#E3FAF5\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0C8F8A'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0C8F8A'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 80.00,
+          "width": 220.00,
+          "x": 1036.00,
+          "y": 12.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"792f77595b7472c09e4c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":469,\"z\":9000,\"width\":764,\"height\":227,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"churn_dashboard.plan_type\",\"active\":true},{\"queryRef\":\"churn_dashboard.Complaint Status\",\"active\":true}],\"Values\":[{\"queryRef\":\"churn_dashboard.Total Customers\"},{\"queryRef\":\"churn_dashboard.Churned Customers\"},{\"queryRef\":\"churn_dashboard.Churn Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"plan_type\"},\"Name\":\"churn_dashboard.plan_type\",\"NativeReferenceName\":\"plan_type\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Complaint Status\"},\"Name\":\"churn_dashboard.Complaint Status\",\"NativeReferenceName\":\"Complaint Status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"}]},\"expansionStates\":[{\"roles\":[\"Rows\"],\"levels\":[{\"queryRefs\":[\"churn_dashboard.plan_type\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"churn_dashboard\"}},\"Property\":\"plan_type\"}}],\"isPinned\":true},{\"queryRefs\":[\"churn_dashboard.Complaint Status\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null,\"children\":[{\"identityValues\":[{\"Literal\":{\"Value\":\"'Contract'\"}}],\"isToggled\":true},{\"identityValues\":[{\"Literal\":{\"Value\":\"'Pay as you go'\"}}],\"isToggled\":true}]}}],\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Customer segments | risk and volume'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 227.00,
+          "width": 764.00,
+          "x": 24.00,
+          "y": 469.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"c3a0ad5c048650b3c14c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":804.3768996960487,\"y\":468.8145896656535,\"z\":10000,\"width\":451.306990881459,\"height\":90.45592705167174,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"churn_dashboard.age_group\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"age_group\"},\"Name\":\"churn_dashboard.age_group\",\"NativeReferenceName\":\"age_group\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Filter by age group'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 90.46,
+          "width": 451.31,
+          "x": 804.38,
+          "y": 468.81,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"fa1a39e18b45044ab754\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":103,\"z\":2000,\"width\":299,\"height\":123,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"churn_dashboard.Total Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"value\":[{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"29D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#142D4E'\"}}}}}},\"selector\":{\"metadata\":\"churn_dashboard.Total Customers\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#E9F1FA'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#427FB9'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 123.00,
+          "width": 299.00,
+          "x": 24.00,
+          "y": 103.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"fa640a44b02d1d32d16b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":856,\"y\":240,\"z\":8000,\"width\":400,\"height\":213,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"churn_dashboard.Usage Group\",\"active\":true}],\"Y\":[{\"queryRef\":\"churn_dashboard.Churn Rate\"}],\"Tooltips\":[{\"queryRef\":\"churn_dashboard.Total Customers\"},{\"queryRef\":\"churn_dashboard.Churned Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"churn_dashboard\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Usage Group\"},\"Name\":\"churn_dashboard.Usage Group\",\"NativeReferenceName\":\"Usage Group\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"},\"Name\":\"churn_dashboard.Churn Rate\",\"NativeReferenceName\":\"Churn Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Customers\"},\"Name\":\"churn_dashboard.Total Customers\",\"NativeReferenceName\":\"Total Customers\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churned Customers\"},\"Name\":\"churn_dashboard.Churned Customers\",\"NativeReferenceName\":\"Churned Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Churn Rate\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0C8F8A'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Churn rate | call usage'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CFDEE7'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 213.00,
+          "width": 400.00,
+          "x": 856.00,
+          "y": 240.00,
+          "z": 8000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ],
+  "theme": "Telecom_Insight___Navy_&_Teal2512354672834821.json"
+}

@@ -1,0 +1,129 @@
+table churn_dashboard
+	lineageTag: ba31cebb-c3f1-4cb4-82f4-7c24b03144f9
+
+	measure 'Total Customers' = COUNTROWS('churn_dashboard')
+		formatString: 0
+		lineageTag: ea1e2e21-c687-4e7a-aaac-f163aefcc009
+
+	measure 'Churned Customers' = SUM('churn_dashboard'[churn])
+		formatString: 0
+		lineageTag: 9f86dd7c-c731-461a-a5c7-37030ae7fb26
+
+	measure 'Retained Customers' = [Total Customers] - [Churned Customers]
+		formatString: 0
+		lineageTag: f17f1651-704c-404f-bfbd-ef7beaa1810c
+
+	measure 'Churn Rate' = DIVIDE([Churned Customers], [Total Customers])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: bca05594-cffc-401f-9ca3-d13d31e42195
+
+	column plan_type
+		dataType: string
+		lineageTag: 16f35f38-2b8d-4fe0-a901-003dfb0c52cc
+		summarizeBy: none
+		sourceColumn: plan_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column complaint_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ae6b231-7a7a-4c75-941b-4ebadbb3e350
+		summarizeBy: sum
+		sourceColumn: complaint_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_group
+		dataType: int64
+		formatString: 0
+		lineageTag: 12cd6dfe-70df-491b-a22a-faa685e5b4c4
+		summarizeBy: sum
+		sourceColumn: age_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column subscription_length
+		dataType: int64
+		formatString: 0
+		lineageTag: c781af0c-9389-4588-af69-4fb8dd8aeae3
+		summarizeBy: sum
+		sourceColumn: subscription_length
+
+		annotation SummarizationSetBy = Automatic
+
+	column frequency_of_use
+		dataType: int64
+		formatString: 0
+		lineageTag: d5c7cd08-6640-48b9-8be9-bd69738ab694
+		summarizeBy: sum
+		sourceColumn: frequency_of_use
+
+		annotation SummarizationSetBy = Automatic
+
+	column call_failure
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fd42f45-0a92-4cb9-8494-8b8ad995f3c6
+		summarizeBy: sum
+		sourceColumn: call_failure
+
+		annotation SummarizationSetBy = Automatic
+
+	column churn
+		dataType: int64
+		formatString: 0
+		lineageTag: 10b6d150-3ba3-4a59-b014-ff92f84856ce
+		summarizeBy: sum
+		sourceColumn: churn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Complaint Status' = IF('churn_dashboard'[complaint_flag] = 1, "Complaint", "No complaint")
+		lineageTag: 7be3abd1-acb2-41bc-8b5a-64c0725615b3
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Usage Group' =
+			SWITCH(TRUE(),
+			    'churn_dashboard'[frequency_of_use] = 0, "0 calls",
+			    'churn_dashboard'[frequency_of_use] <= 30, "1-30 calls",
+			    'churn_dashboard'[frequency_of_use] <= 100, "31-100 calls",
+			    "101+ calls"
+			)
+		lineageTag: 8826afa3-d7bb-4982-bb29-c933c0dd5c53
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Segment' = 'churn_dashboard'[plan_type] & " | " & 'churn_dashboard'[Complaint Status]
+		lineageTag: b2f051a7-fbcd-4f2f-b0ea-98349d073410
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tenure Group' =
+			SWITCH(TRUE(),
+			    'churn_dashboard'[subscription_length] < 12, "Under 12 months",
+			    'churn_dashboard'[subscription_length] < 24, "12-23 months",
+			    'churn_dashboard'[subscription_length] < 36, "24-35 months",
+			    "36+ months"
+			)
+		lineageTag: 1d025d93-bdd4-4eae-b683-0ac7dd2a1ee5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition churn_dashboard = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\uni\ML\reliable-value-aware-churn\churn_dashboard.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"plan_type", type text}, {"complaint_flag", Int64.Type}, {"age_group", Int64.Type}, {"subscription_length", Int64.Type}, {"frequency_of_use", Int64.Type}, {"call_failure", Int64.Type}, {"churn", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
